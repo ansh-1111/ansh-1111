@@ -12,6 +12,14 @@
 
 I build dashboards for sales, finance and operations teams. I use **SQL** to reconcile data, **Tableau** to investigate performance and **Python** to explore customer behaviour. I start by asking what decision each metric should support.
 
+## Featured projects · 24 December 2026
+
+[**Hotel revenue & occupancy**](https://github.com/ansh-1111/ansh-1111/tree/main/hotel-revenue) · How much does taking rooms out of service change occupancy? Explore five simulated hotels, switch the definition and export daily figures for Tableau.
+
+[![Hotel revenue dashboard](https://raw.githubusercontent.com/ansh-1111/ansh-1111/main/hotel-revenue/preview.jpg)](https://github.com/ansh-1111/ansh-1111/tree/main/hotel-revenue)
+
+[**Retail SQL warehouse**](https://github.com/ansh-1111/ansh-1111/tree/main/retail-warehouse) · Trace a year-over-year decline across 5,095 orders. Includes Python, SQLite, a dimensional model and tests for duplicate files and corrections.
+
 ## Tableau & SQL dashboards
 
 <table>

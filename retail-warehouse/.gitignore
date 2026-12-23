@@ -1,0 +1,3 @@
+*.db
+monthly.csv
+__pycache__/
