@@ -31,3 +31,15 @@ IF [Available room nights] > 0 THEN SUM([roomRevenue]) / [Available room nights]
 ```
 
 Format occupancy as a percentage and amounts in INR. Divide portfolio totals instead of averaging hotel percentages so a small property does not carry the same weight as a large one. Budget comparisons cover elapsed days only. The dashboard itself uses HTML, CSS and JavaScript.
+
+### Run the optional browser tests
+
+From this folder, run the following commands with Python installed.
+
+```sh
+python -m pip install playwright
+python -m playwright install chromium
+python test_dashboard.py
+```
+
+The tests exercise 48 filter combinations, check the CSV export and verify that the dashboard fits a 380-pixel viewport.

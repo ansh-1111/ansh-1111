@@ -12,7 +12,9 @@
 
 I build dashboards for sales, finance and operations teams. I use **SQL** to reconcile data, **Tableau** to investigate performance and **Python** to explore customer behaviour. I start by asking what decision each metric should support.
 
-## Featured projects · 24 December 2026
+## Featured projects
+
+[Download both BI projects](https://github.com/ansh-1111/ansh-1111/raw/refs/heads/main/Anshul_Pundhir_BI_Portfolio.zip) · [Walk through both demos](https://github.com/ansh-1111/ansh-1111/blob/main/Interview_Notes.md)
 
 [**Hotel revenue & occupancy**](https://github.com/ansh-1111/ansh-1111/tree/main/hotel-revenue) · How much does taking rooms out of service change occupancy? Explore five simulated hotels, switch the definition and export daily figures for Tableau.
 
