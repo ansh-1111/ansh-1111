@@ -33,6 +33,35 @@ I build dashboards for sales, finance and operations teams. I use **SQL** to rec
 </tr>
 </table>
 
+## Professional Experience
+
+### Analyst – Data Insights | Scatterpie Analytics
+**Nov 2025 – Present** · Hospitality, financial services, logistics and IT services
+
+- **Tableau Next & Salesforce Data 360** — Deployed dashboards and semantic models to production for hotel and non-banking financial company (NBFC) clients. Translated business requirements into reusable KPI definitions in Tableau Semantics.
+- **Hospitality analytics** — Built Daily Flash, Hotel Overview, profit and loss, and HR dashboards for a five-property group. Worked with Finance, HR and IT to standardize reporting.
+- **Semantic modeling** — Related daily room activity and ledger entries to monthly budgets by property and period. Defined the level of detail for each measure to avoid counting monthly targets more than once.
+- **KPI validation** — Used FIXED LOD expressions for occupancy, average daily rate and revenue per available room. Traced conflicting occupancy figures to how teams counted out-of-order rooms and explained both methods to Finance.
+- **Reporting automation** — Automated ledger mapping in Tableau Prep, published shared data sources to Tableau Cloud and configured Tableau Pulse for revenue monitoring. Coordinated user acceptance testing and trained business users.
+- **NBFC reporting** — Used SQL to reconcile executive dashboard metrics with source records and refined Tableau Next visualizations based on stakeholder feedback.
+
+### Data Science Trainee | AlmaBetter
+**Feb 2024 – Oct 2025** · IIT Guwahati certification program
+
+- Analyzed 500,000+ records with SQL, Python, pandas and NumPy. Built Power BI dashboards with DAX measures and Excel reports that reduced manual reporting effort by 40% in training projects.
+- Built Tableau dashboards, studied Salesforce Data Cloud (now Data 360) concepts and improved query performance by 50% through SQL and relational database optimization.
+
+### Assistant Manager | PlanetSpark
+**Jan 2023 – Nov 2023** · Gurugram
+
+- Led six sales executives. Managed CRM data in SQL and Excel and maintained Tableau dashboards for lead conversion and team productivity.
+- Identified gaps in the sales funnel and recommended changes that improved lead conversion by 15% and team productivity by 20%.
+
+### MIS Executive | Vedantu Innovations Pvt. Ltd.
+**Oct 2020 – Oct 2022**
+
+- Prepared daily, weekly and monthly MIS reports using SQL and Excel. Shared sales trends and forecasts with Sales, Marketing and Operations to support planning and B2B negotiations.
+
 ## Tableau Next & Salesforce Data 360
 
 **Semantic modeling example · HUL sales data**
