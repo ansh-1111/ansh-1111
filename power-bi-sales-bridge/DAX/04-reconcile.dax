@@ -1,0 +1,7 @@
+EVALUATE
+VAR ByProduct = SUMX(VALUES('Sales'[Category]), [Sales Change])
+RETURN ROW(
+    "Total change", [Sales Change],
+    "Category sum", ByProduct,
+    "Difference (expect zero)", [Sales Change] - ByProduct
+)

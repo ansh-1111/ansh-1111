@@ -1,0 +1,7 @@
+EVALUATE
+SUMMARIZECOLUMNS(
+    'Sales'[MonthNo],
+    TREATAS({2022}, 'Sales'[Year]),
+    "Current", [Sales Value], "Prior", [Prior Sales], "Running total", [Sales YTD]
+)
+ORDER BY 'Sales'[MonthNo]

@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="696" viewBox="0 0 1200 696"><title>Sales performance, 2022 compared to 2021. Independent calculation preview.</title>
+<rect x="0" y="0" width="1200" height="696" rx="10" fill="#EDF2F6"/>
+<rect x="0" y="0" width="1200" height="85" rx="0" fill="#122942"/>
+<text x="28" y="53" font-family="DejaVu Sans, sans-serif" font-weight="700" font-size="30" fill="white" text-anchor="start">Retail sales   /   Year in review</text>
+<text x="1170" y="50" font-family="DejaVu Sans, sans-serif" font-weight="700" font-size="15" fill="#7EE2D1" text-anchor="end">2022   vs   2021     •     SAMPLE DATA</text>
+<rect x="24" y="102" width="279" height="106" rx="10" fill="#fff"/>
+<text x="42" y="132" font-family="DejaVu Sans, sans-serif" font-weight="700" font-size="14" fill="#51657B" text-anchor="start">SALES</text>
+<text x="42" y="183" font-family="DejaVu Sans, sans-serif" font-weight="700" font-size="37" fill="#122942" text-anchor="start">33.32M</text>
+<rect x="315" y="102" width="279" height="106" rx="10" fill="#fff"/>
+<text x="333" y="132" font-family="DejaVu Sans, sans-serif" font-weight="700" font-size="14" fill="#51657B" text-anchor="start">PRIOR YEAR</text>
+<text x="333" y="183" font-family="DejaVu Sans, sans-serif" font-weight="700" font-size="37" fill="#122942" text-anchor="start">33.66M</text>
+<rect x="606" y="102" width="279" height="106" rx="10" fill="#fff"/>
+<text x="624" y="132" font-family="DejaVu Sans, sans-serif" font-weight="700" font-size="14" fill="#51657B" text-anchor="start">YEAR-OVER-YEAR</text>
+<text x="624" y="183" font-family="DejaVu Sans, sans-serif" font-weight="700" font-size="37" fill="#B34B29" text-anchor="start">−1.00%</text>
+<rect x="897" y="102" width="279" height="106" rx="10" fill="#fff"/>
+<text x="915" y="132" font-family="DejaVu Sans, sans-serif" font-weight="700" font-size="14" fill="#51657B" text-anchor="start">GROSS PROFIT</text>
+<text x="915" y="183" font-family="DejaVu Sans, sans-serif" font-weight="700" font-size="37" fill="#122942" text-anchor="start">7.69M</text>
+<rect x="24" y="225" width="564" height="410" rx="10" fill="#fff"/>
+<rect x="602" y="225" width="570" height="410" rx="10" fill="#fff"/>
+<text x="44" y="263" font-family="DejaVu Sans, sans-serif" font-weight="700" font-size="22" fill="#122942" text-anchor="start">Monthly sales</text>
+<text x="435" y="262" font-family="DejaVu Sans, sans-serif" font-weight="400" font-size="15" fill="#51657B" text-anchor="start">● 2021</text>
+<text x="510" y="262" font-family="DejaVu Sans, sans-serif" font-weight="400" font-size="15" fill="#067D72" text-anchor="start">● 2022</text>
+<rect x="80" y="519" width="475" height="1" rx="0" fill="#D6E1E9"/>
+<text x="71" y="524" font-family="DejaVu Sans, sans-serif" font-weight="400" font-size="13" fill="#51657B" text-anchor="end">0M</text>
+<rect x="80" y="476" width="475" height="1" rx="0" fill="#D6E1E9"/>
+<text x="71" y="481" font-family="DejaVu Sans, sans-serif" font-weight="400" font-size="13" fill="#51657B" text-anchor="end">2M</text>
+<rect x="80" y="433" width="475" height="1" rx="0" fill="#D6E1E9"/>
+<text x="71" y="438" font-family="DejaVu Sans, sans-serif" font-weight="400" font-size="13" fill="#51657B" text-anchor="end">4M</text>
+<rect x="80" y="390" width="475" height="1" rx="0" fill="#D6E1E9"/>
+<text x="71" y="395" font-family="DejaVu Sans, sans-serif" font-weight="400" font-size="13" fill="#51657B" text-anchor="end">6M</text>
+<rect x="80" y="347" width="475" height="1" rx="0" fill="#D6E1E9"/>
+<text x="71" y="352" font-family="DejaVu Sans, sans-serif" font-weight="400" font-size="13" fill="#51657B" text-anchor="end">8M</text>
+<rect x="80" y="304" width="475" height="1" rx="0" fill="#D6E1E9"/>
+<text x="71" y="309" font-family="DejaVu Sans, sans-serif" font-weight="400" font-size="13" fill="#51657B" text-anchor="end">10M</text>
+<text x="82" y="543" font-family="DejaVu Sans, sans-serif" font-weight="400" font-size="12" fill="#51657B" text-anchor="middle">Jan</text>
+<text x="125" y="543" font-family="DejaVu Sans, sans-serif" font-weight="400" font-size="12" fill="#51657B" text-anchor="middle">Feb</text>
+<text x="168" y="543" font-family="DejaVu Sans, sans-serif" font-weight="400" font-size="12" fill="#51657B" text-anchor="middle">Mar</text>
+<text x="211" y="543" font-family="DejaVu Sans, sans-serif" font-weight="400" font-size="12" fill="#51657B" text-anchor="middle">Apr</text>
+<text x="254" y="543" font-family="DejaVu Sans, sans-serif" font-weight="400" font-size="12" fill="#51657B" text-anchor="middle">May</text>
+<text x="297" y="543" font-family="DejaVu Sans, sans-serif" font-weight="400" font-size="12" fill="#51657B" text-anchor="middle">Jun</text>
+<text x="340" y="543" font-family="DejaVu Sans, sans-serif" font-weight="400" font-size="12" fill="#51657B" text-anchor="middle">Jul</text>
+<text x="383" y="543" font-family="DejaVu Sans, sans-serif" font-weight="400" font-size="12" fill="#51657B" text-anchor="middle">Aug</text>
+<text x="426" y="543" font-family="DejaVu Sans, sans-serif" font-weight="400" font-size="12" fill="#51657B" text-anchor="middle">Sep</text>
+<text x="469" y="543" font-family="DejaVu Sans, sans-serif" font-weight="400" font-size="12" fill="#51657B" text-anchor="middle">Oct</text>
+<text x="512" y="543" font-family="DejaVu Sans, sans-serif" font-weight="400" font-size="12" fill="#51657B" text-anchor="middle">Nov</text>
+<text x="555" y="543" font-family="DejaVu Sans, sans-serif" font-weight="400" font-size="12" fill="#51657B" text-anchor="middle">Dec</text>
+<polyline points="82,495.3383685 125,504.3455355 168,314.32941700000003 211,361.4528375 254,427.1498715 297,495.409641 340,499.6572025 383,504.692395 426,450.040642 469,502.4751215 512,489.1776295 555,460.296056" fill="none" stroke="#51657B" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="82,498.9746635 125,504.859536 168,318.6026925 211,355.130268 254,437.656556 297,494.1795615 340,500.360145 383,507.9656195 426,451.40851499999997 469,502.903595 512,486.608186 555,452.94939850000003" fill="none" stroke="#067D72" stroke-width="3" stroke-linejoin="round"/>
+<text x="45" y="583" font-family="DejaVu Sans, sans-serif" font-weight="700" font-size="16" fill="#122942" text-anchor="start">March and April accounted for 50.8% of 2022 sales.</text>
+<text x="45" y="610" font-family="DejaVu Sans, sans-serif" font-weight="400" font-size="15" fill="#51657B" text-anchor="start">Compare the same months before inferring a trend.</text>
+<text x="624" y="263" font-family="DejaVu Sans, sans-serif" font-weight="700" font-size="22" fill="#122942" text-anchor="start">Sales change by category</text>
+<text x="624" y="301" font-family="DejaVu Sans, sans-serif" font-weight="400" font-size="14" fill="#122942" text-anchor="start">CPU</text>
+<rect x="767.9166666666666" y="290" width="196.08333333333334" height="11" rx="2" fill="#B34B29"/>
+<text x="1153" y="301" font-family="DejaVu Sans, sans-serif" font-weight="700" font-size="14" fill="#B34B29" text-anchor="end">-470.6K</text>
+<text x="624" y="327" font-family="DejaVu Sans, sans-serif" font-weight="400" font-size="14" fill="#122942" text-anchor="start">Monitor</text>
+<rect x="845.0229166666667" y="316" width="118.97708333333334" height="11" rx="2" fill="#B34B29"/>
+<text x="1153" y="327" font-family="DejaVu Sans, sans-serif" font-weight="700" font-size="14" fill="#B34B29" text-anchor="end">-285.5K</text>
+<text x="624" y="353" font-family="DejaVu Sans, sans-serif" font-weight="400" font-size="14" fill="#122942" text-anchor="start">Cabinet</text>
+<rect x="924.8645833333334" y="342" width="39.135416666666664" height="11" rx="2" fill="#B34B29"/>
+<text x="1153" y="353" font-family="DejaVu Sans, sans-serif" font-weight="700" font-size="14" fill="#B34B29" text-anchor="end">-93.9K</text>
+<text x="624" y="379" font-family="DejaVu Sans, sans-serif" font-weight="400" font-size="14" fill="#122942" text-anchor="start">Printer</text>
+<rect x="928.2825" y="368" width="35.7175" height="11" rx="2" fill="#B34B29"/>
+<text x="1153" y="379" font-family="DejaVu Sans, sans-serif" font-weight="700" font-size="14" fill="#B34B29" text-anchor="end">-85.7K</text>
+<text x="624" y="405" font-family="DejaVu Sans, sans-serif" font-weight="400" font-size="14" fill="#122942" text-anchor="start">Mouse</text>
+<rect x="956.525" y="394" width="7.475" height="11" rx="2" fill="#B34B29"/>
+<text x="1153" y="405" font-family="DejaVu Sans, sans-serif" font-weight="700" font-size="14" fill="#B34B29" text-anchor="end">-17.9K</text>
+<text x="624" y="431" font-family="DejaVu Sans, sans-serif" font-weight="400" font-size="14" fill="#122942" text-anchor="start">Keyboard</text>
+<rect x="960.9125" y="420" width="3.0875" height="11" rx="2" fill="#B34B29"/>
+<text x="1153" y="431" font-family="DejaVu Sans, sans-serif" font-weight="700" font-size="14" fill="#B34B29" text-anchor="end">-7.4K</text>
+<text x="624" y="457" font-family="DejaVu Sans, sans-serif" font-weight="400" font-size="14" fill="#122942" text-anchor="start">Computer Case</text>
+<rect x="964" y="446" width="4.1275" height="11" rx="2" fill="#067D72"/>
+<text x="1153" y="457" font-family="DejaVu Sans, sans-serif" font-weight="700" font-size="14" fill="#067D72" text-anchor="end">+9.9K</text>
+<text x="624" y="483" font-family="DejaVu Sans, sans-serif" font-weight="400" font-size="14" fill="#122942" text-anchor="start">NIC</text>
+<rect x="964" y="472" width="13.86125" height="11" rx="2" fill="#067D72"/>
+<text x="1153" y="483" font-family="DejaVu Sans, sans-serif" font-weight="700" font-size="14" fill="#067D72" text-anchor="end">+33.3K</text>
+<text x="624" y="509" font-family="DejaVu Sans, sans-serif" font-weight="400" font-size="14" fill="#122942" text-anchor="start">HDD</text>
+<rect x="964" y="498" width="19.770833333333332" height="11" rx="2" fill="#067D72"/>
+<text x="1153" y="509" font-family="DejaVu Sans, sans-serif" font-weight="700" font-size="14" fill="#067D72" text-anchor="end">+47.5K</text>
+<text x="624" y="535" font-family="DejaVu Sans, sans-serif" font-weight="400" font-size="14" fill="#122942" text-anchor="start">RAM</text>
+<rect x="964" y="524" width="24.932916666666667" height="11" rx="2" fill="#067D72"/>
+<text x="1153" y="535" font-family="DejaVu Sans, sans-serif" font-weight="700" font-size="14" fill="#067D72" text-anchor="end">+59.8K</text>
+<text x="624" y="561" font-family="DejaVu Sans, sans-serif" font-weight="400" font-size="14" fill="#122942" text-anchor="start">Motherboard</text>
+<rect x="964" y="550" width="35.36" height="11" rx="2" fill="#067D72"/>
+<text x="1153" y="561" font-family="DejaVu Sans, sans-serif" font-weight="700" font-size="14" fill="#067D72" text-anchor="end">+84.9K</text>
+<text x="624" y="587" font-family="DejaVu Sans, sans-serif" font-weight="400" font-size="14" fill="#122942" text-anchor="start">SSD</text>
+<rect x="964" y="576" width="65.54166666666667" height="11" rx="2" fill="#067D72"/>
+<text x="1153" y="587" font-family="DejaVu Sans, sans-serif" font-weight="700" font-size="14" fill="#067D72" text-anchor="end">+157.3K</text>
+<text x="624" y="613" font-family="DejaVu Sans, sans-serif" font-weight="400" font-size="14" fill="#122942" text-anchor="start">Graphic Card</text>
+<rect x="964" y="602" width="96.6875" height="11" rx="2" fill="#067D72"/>
+<text x="1153" y="613" font-family="DejaVu Sans, sans-serif" font-weight="700" font-size="14" fill="#067D72" text-anchor="end">+232.1K</text>
+<rect x="963" y="282" width="1" height="337" rx="0" fill="#51657B"/>
+<text x="26" y="672" font-family="DejaVu Sans, sans-serif" font-weight="400" font-size="15" fill="#51657B" text-anchor="start">Calculated preview   /   Python reference values for the Power BI project</text>
+<text x="1172" y="672" font-family="DejaVu Sans, sans-serif" font-weight="700" font-size="14" fill="#51657B" text-anchor="end">ANSHUL PUNDHIR</text>
+</svg>

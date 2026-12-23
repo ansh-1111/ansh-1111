@@ -33,6 +33,16 @@ I build dashboards for sales, finance and operations teams. I use **SQL** to rec
 </tr>
 </table>
 
+## Power BI & DAX · Retail Sales Performance
+
+**Created 24 December 2026** · 14 measures · 4 DAX queries · 5,095 sample orders
+
+[![Calculated sales dashboard preview for 2022](https://raw.githubusercontent.com/ansh-1111/ansh-1111/main/power-bi-sales-bridge/preview.svg)](https://github.com/ansh-1111/ansh-1111/tree/main/power-bi-sales-bridge)
+
+**What drove the 1% sales decline?** CPU and monitor sales fell by 756,145. Other categories offset more than half that drop. The project uses **CALCULATE, RANKX, SUMX and TREATAS** to compare years, rank categories and reconcile the change.
+
+[Explore the Power BI project](https://github.com/ansh-1111/ansh-1111/tree/main/power-bi-sales-bridge) · [DAX measures](https://github.com/ansh-1111/ansh-1111/blob/main/power-bi-sales-bridge/DAX/Measures.md) · [Run the queries](https://github.com/ansh-1111/ansh-1111/tree/main/power-bi-sales-bridge/DAX)
+
 ## Machine Learning · Python & scikit-learn
 
 **Portfolio projects created 24 December 2026** · [Notebooks, code and Tableau-ready data](https://github.com/ansh-1111/ansh-1111/tree/main/machine-learning)

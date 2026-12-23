@@ -1,0 +1,8 @@
+EVALUATE
+SUMMARIZECOLUMNS(
+    'Sales'[Category],
+    TREATAS({2022}, 'Sales'[Year]),
+    "Sales", [Sales Value], "Change", [Sales Change],
+    "Mix", [Category Share], "Rank", [Category Rank]
+)
+ORDER BY [Change] ASC

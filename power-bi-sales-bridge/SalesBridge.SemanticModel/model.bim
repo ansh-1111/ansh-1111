@@ -1,0 +1,147 @@
+{
+  "name": "SalesBridge",
+  "compatibilityLevel": 1600,
+  "model": {
+    "culture": "en-US",
+    "defaultPowerBIDataSourceVersion": "powerBI_V3",
+    "sourceQueryCulture": "en-US",
+    "tables": [
+      {
+        "name": "Sales",
+        "columns": [
+          {
+            "name": "Year",
+            "dataType": "int64",
+            "sourceColumn": "Year",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "MonthNo",
+            "dataType": "int64",
+            "sourceColumn": "MonthNo",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Category",
+            "dataType": "string",
+            "sourceColumn": "Category",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Amount",
+            "dataType": "int64",
+            "sourceColumn": "Amount",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Cost",
+            "dataType": "int64",
+            "sourceColumn": "Cost",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Units",
+            "dataType": "int64",
+            "sourceColumn": "Units",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Orders",
+            "dataType": "int64",
+            "sourceColumn": "Orders",
+            "summarizeBy": "none"
+          }
+        ],
+        "measures": [
+          {
+            "name": "Focus Year",
+            "expression": "MAX('Sales'[Year])",
+            "formatString": "0"
+          },
+          {
+            "name": "Sales Value",
+            "expression": "VAR Y = [Focus Year]\nRETURN CALCULATE(SUM('Sales'[Amount]), 'Sales'[Year] = Y)",
+            "formatString": "#,0;(#,0);0"
+          },
+          {
+            "name": "Order Count",
+            "expression": "VAR Y = [Focus Year]\nRETURN CALCULATE(SUM('Sales'[Orders]), 'Sales'[Year] = Y)",
+            "formatString": "#,0;(#,0);0"
+          },
+          {
+            "name": "Units Sold",
+            "expression": "VAR Y = [Focus Year]\nRETURN CALCULATE(SUM('Sales'[Units]), 'Sales'[Year] = Y)",
+            "formatString": "#,0;(#,0);0"
+          },
+          {
+            "name": "Sales Cost",
+            "expression": "VAR Y = [Focus Year]\nRETURN CALCULATE(SUM('Sales'[Cost]), 'Sales'[Year] = Y)",
+            "formatString": "#,0;(#,0);0"
+          },
+          {
+            "name": "Prior Sales",
+            "expression": "VAR Y = [Focus Year] - 1\nRETURN CALCULATE(SUM('Sales'[Amount]), 'Sales'[Year] = Y)",
+            "formatString": "#,0;(#,0);0"
+          },
+          {
+            "name": "Sales Change",
+            "expression": "IF(NOT ISBLANK([Prior Sales]), [Sales Value] - [Prior Sales])",
+            "formatString": "#,0;(#,0);0"
+          },
+          {
+            "name": "YoY Growth",
+            "expression": "DIVIDE([Sales Change], [Prior Sales])",
+            "formatString": "0.00%;(0.00%);0.00%"
+          },
+          {
+            "name": "Gross Profit",
+            "expression": "[Sales Value] - [Sales Cost]",
+            "formatString": "#,0;(#,0);0"
+          },
+          {
+            "name": "Gross Margin",
+            "expression": "DIVIDE([Gross Profit], [Sales Value])",
+            "formatString": "0.00%;(0.00%);0.00%"
+          },
+          {
+            "name": "Average Order Value",
+            "expression": "DIVIDE([Sales Value], [Order Count])",
+            "formatString": "#,0.00"
+          },
+          {
+            "name": "Category Share",
+            "expression": "DIVIDE([Sales Value], CALCULATE([Sales Value], REMOVEFILTERS('Sales'[Category])))",
+            "formatString": "0.00%;(0.00%);0.00%"
+          },
+          {
+            "name": "Category Rank",
+            "expression": "RANKX(ALLSELECTED('Sales'[Category]), [Sales Value], , DESC, DENSE)",
+            "formatString": "0"
+          },
+          {
+            "name": "Sales YTD",
+            "expression": "VAR LastMonth = MAX('Sales'[MonthNo])\nRETURN CALCULATE([Sales Value], FILTER(ALL('Sales'[MonthNo]), 'Sales'[MonthNo] <= LastMonth))",
+            "formatString": "#,0;(#,0);0"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Sales",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Source = Csv.Document(Binary.Decompress(Binary.FromText(\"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\", BinaryEncoding.Base64), Compression.GZip), [Delimiter=\",\", Encoding=65001]),",
+                "    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),",
+                "    Typed = Table.TransformColumnTypes(Headers, {{\"Year\", Int64.Type}, {\"MonthNo\", Int64.Type}, {\"Category\", type text}, {\"Amount\", Int64.Type}, {\"Cost\", Int64.Type}, {\"Units\", Int64.Type}, {\"Orders\", Int64.Type}})",
+                "in",
+                "    Typed"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

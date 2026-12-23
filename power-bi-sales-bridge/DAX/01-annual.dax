@@ -1,0 +1,8 @@
+EVALUATE
+SUMMARIZECOLUMNS(
+    'Sales'[Year],
+    "Sales", [Sales Value], "Prior", [Prior Sales],
+    "Delta", [Sales Change], "YoY", [YoY Growth],
+    "Orders", [Order Count], "AOV", [Average Order Value]
+)
+ORDER BY 'Sales'[Year]
