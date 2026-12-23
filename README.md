@@ -1,40 +1,57 @@
-# Anshul Pundhir
+![Anshul Pundhir | Business Intelligence | Tableau, SQL, Python | Tableau Next, Salesforce Data 360 and Semantic Modeling](https://raw.githubusercontent.com/ansh-1111/ansh-1111/main/assets/bi-portfolio.svg)
 
-**Tableau Developer · Data Analyst · Business Intelligence**
+<p align="center">
+<a href="https://public.tableau.com/app/profile/anshul.pundhir/vizzes"><b>Tableau Public</b></a> &nbsp; · &nbsp;
+<a href="https://github.com/ansh-1111/HUL-sales-performance-dashboard#sql-checks"><b>SQL analysis</b></a> &nbsp; · &nbsp;
+<a href="https://github.com/ansh-1111/Booking.com-booking-Analysis-EDA-using-Python/blob/main/Anshul___Hotel_Booking_Analysis.ipynb"><b>Python notebook</b></a> &nbsp; · &nbsp;
+<a href="https://github.com/ansh-1111/Sales-Dashboard-PowerBI/blob/main/README.md"><b>Power BI demo</b></a> &nbsp; · &nbsp;
+<a href="https://www.linkedin.com/in/anshul-analytics/"><b>LinkedIn</b></a>
+</p>
 
-[Tableau Public](https://public.tableau.com/app/profile/anshul.pundhir/vizzes) · [LinkedIn](https://www.linkedin.com/in/anshul-analytics/) · [SQL example](https://github.com/ansh-1111/HUL-sales-performance-dashboard#sql-checks) · [Power BI walkthrough](https://github.com/ansh-1111/Sales-Dashboard-PowerBI/blob/main/README.md)
+## Tableau Developer & Data Analyst
 
-I build dashboards that help business teams investigate changes in sales, profitability and customer demand. I use SQL to check the underlying numbers, Tableau and Power BI to make comparisons easier, and Python to explore patterns in the data.
+I build dashboards for sales, finance and operations teams. I use **SQL** to reconcile data, **Tableau** to investigate performance and **Python** to explore customer behaviour. I start by asking what decision each metric should support.
 
-## Featured work
+## Tableau & SQL dashboards
 
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/ansh-1111/HUL-sales-performance-dashboard"><img src="https://raw.githubusercontent.com/ansh-1111/HUL-sales-performance-dashboard/main/Final%20Dashboard.png" alt="HUL sales dashboard with targets, growth and product rankings" width="100%"></a>
-<h3><a href="https://github.com/ansh-1111/HUL-sales-performance-dashboard">HUL sales performance</a></h3>
-<p>Which products are growing but still missing target? Compare sales and volume, then check whether duplicate rows could distort the result.</p>
-<strong>Tableau · SQL · Tableau Prep</strong>
+<h3><a href="https://github.com/ansh-1111/HUL-sales-performance-dashboard">Tableau | HUL Sales Dashboard</a></h3>
+<strong>SQL · Tableau Prep · Sales Analytics</strong>
+<p><a href="https://github.com/ansh-1111/HUL-sales-performance-dashboard"><img src="https://raw.githubusercontent.com/ansh-1111/HUL-sales-performance-dashboard/main/Final%20Dashboard.png" alt="HUL sales, targets and product rankings" width="100%"></a></p>
+<p>Which products are growing but missing target? Compare year-over-year sales, volume and target attainment by product.</p>
+<a href="https://github.com/ansh-1111/HUL-sales-performance-dashboard/blob/main/HUL%20POC.twbx">Tableau workbook</a> · <a href="https://github.com/ansh-1111/HUL-sales-performance-dashboard#sql-checks">SQL checks</a>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/ansh-1111/Tableau-kpi-tracking-dashboard"><img src="https://raw.githubusercontent.com/ansh-1111/Tableau-kpi-tracking-dashboard/main/Dashboard%203.png" alt="Executive KPI dashboard with weekly trends, state revenue and fulfilment" width="100%"></a>
-<h3><a href="https://github.com/ansh-1111/Tableau-kpi-tracking-dashboard">Executive KPI dashboard</a></h3>
-<p>Sales rose while profit fell in the sample report. Explore the weekly trends, product mix and fulfilment data, then review the checks needed before interpreting margin.</p>
-<strong>Tableau · SQL · Excel</strong>
+<h3><a href="https://github.com/ansh-1111/Tableau-kpi-tracking-dashboard">Tableau | Executive KPI Dashboard</a></h3>
+<strong>SQL · Excel · Executive Reporting</strong>
+<p><a href="https://github.com/ansh-1111/Tableau-kpi-tracking-dashboard"><img src="https://raw.githubusercontent.com/ansh-1111/Tableau-kpi-tracking-dashboard/main/Dashboard%203.png" alt="Sales and profit trends with regional and product rankings" width="100%"></a></p>
+<p>Sales rose while reported profit fell. Explore weekly trends, regional revenue and fulfilment, then check the underlying measures.</p>
+<a href="https://github.com/ansh-1111/Tableau-kpi-tracking-dashboard/blob/main/Dashboard%203.png">Dashboard preview</a> · <a href="https://github.com/ansh-1111/Tableau-kpi-tracking-dashboard">Analysis</a>
 </td>
 </tr>
 </table>
 
-## A data quality check worth making
+## Tableau Next & Salesforce Data 360
 
-The HUL sample contains **5,009 rows and 5,000 order IDs**. Removing exact duplicates leaves 5,001 rows. One order still contains two different products, so keeping only one row per order would discard a product line. [See the SQL and results](https://github.com/ansh-1111/HUL-sales-performance-dashboard#sql-checks).
+**Semantic modeling example · HUL sales data**
 
-## More projects
+How should a dashboard count orders when a single order contains several products? The [SQL check](https://github.com/ansh-1111/HUL-sales-performance-dashboard#sql-checks) found **5,009 source rows**, **5,001 distinct rows** and **5,000 order IDs**. Keeping one row per order would lose a product line.
 
-| Project | What to explore | Tools |
-| --- | --- | --- |
-| [Sales dashboard](https://github.com/ansh-1111/Sales-Dashboard-PowerBI) | Compare monthly sales by region and product category. | Power BI, Excel |
-| [Hotel booking analysis](https://github.com/ansh-1111/Booking.com-booking-Analysis-EDA-using-Python) | Explore seasonality and length of stay across 119,390 booking records. | Python, pandas |
-| [Netflix recommendations](https://github.com/ansh-1111/NETFLIX_MOVIES_AND_TV_SHOWS_CLUSTERING) | Compare clustering methods and find similar titles using text features. | scikit-learn, TF-IDF |
+Here’s how I would model the public sample in Data 360 and Tableau Semantics.
 
-I’m interested in Tableau development, BI consulting and data analyst roles.
+| Layer | Design choice |
+| --- | --- |
+| Data Model Objects (DMOs) | Keep order lines at product level. Relate each line to its product and distributor, retaining unmatched rows for review. |
+| Calculated Insights | Aggregate sales by distributor and month before comparing them with monthly targets. Count distinct orders separately from units sold. |
+| Tableau Semantics | Define target attainment as total sales divided by total applicable targets. Include each distributor’s target once per month. |
+| Tableau Next | Start with a distributor scorecard. Drill into product sales to investigate shortfalls without assigning distributor targets to individual products. |
+
+## Python & Power BI projects
+
+| Project | Analytical focus |
+| --- | --- |
+| [Python · Hotel Booking Analysis](https://github.com/ansh-1111/Booking.com-booking-Analysis-EDA-using-Python) | Explore seasonality, cancellations and length of stay across 119,390 records with pandas. |
+| [Power BI · Sales Dashboard](https://github.com/ansh-1111/Sales-Dashboard-PowerBI) | Compare monthly sales by region and category with interactive slicers. |
+| [Python · Netflix Recommendations](https://github.com/ansh-1111/NETFLIX_MOVIES_AND_TV_SHOWS_CLUSTERING) | Compare clusters of similar titles and use TF-IDF and cosine similarity to recommend related content. |
