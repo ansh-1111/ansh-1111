@@ -33,6 +33,15 @@ I build dashboards for sales, finance and operations teams. I use **SQL** to rec
 </tr>
 </table>
 
+## Machine Learning · Python & scikit-learn
+
+**Portfolio projects created 24 December 2026** · [Notebooks, code and Tableau-ready data](https://github.com/ansh-1111/ansh-1111/tree/main/machine-learning)
+
+| Project | Method | Result |
+| --- | --- | --- |
+| [Hotel cancellation prediction](https://github.com/ansh-1111/ansh-1111/tree/main/machine-learning/01-hotel-cancellations) | Logistic regression on 12,000 simulated bookings | The highest-risk fifth had a 61.2% cancellation rate versus 30.8% expected at random. |
+| [Retail sales forecasting](https://github.com/ansh-1111/ansh-1111/tree/main/machine-learning/02-sales-forecast) | Random forest and three forecasting baselines across 13 categories | Last year’s same-month sales beat the forest on forecast error, 16.72% vs 20.14% WAPE. |
+
 ## Professional Experience
 
 ### Analyst – Data Insights | Scatterpie Analytics
